@@ -1,5 +1,3 @@
-#Integrating Videobackground with WindowMaker
-
 Thanks to the ingenious menu system within WindowMaker, it's extremely easy to integrate this script and change video backgrounds with ease!
 
 #Customize Config
