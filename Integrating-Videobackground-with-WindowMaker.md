@@ -10,7 +10,7 @@ OK, if you're all good to go here's what we'll do. For this tutorial, I'm going 
 
 #Stopping Video Backgrounds
 
-The above method has one problem, you need to kill the video player before changing the background. Here's a simple way to do so. Under the "Backgrounds" sub-menu again, add "Run Program" and call it "Stop Video Background". In the "Program to Run field", enter "pkill videobackground". You can also add a keyboard bind to make the process easier. Once again, click save and now you have an easy way to stop the video background.
+The above method has one problem, you need to kill the video player before changing the background. Here's a simple way to do so. Under the "Backgrounds" sub-menu again, add "Run Program" and call it "Stop Video Background". In the "Program to Run field", enter "pkill xwinwrap". You can also add a keyboard bind to make the process easier. Once again, click save and now you have an easy way to stop the video background.
 
 Hope you find this helpful!
 -Gethyn.
